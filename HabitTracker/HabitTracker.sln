@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HabitTracker", "HabitTracker\HabitTracker.csproj", "{4A5EDC8F-57CA-4850-856A-91FC74EE718B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A5EDC8F-57CA-4850-856A-91FC74EE718B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A5EDC8F-57CA-4850-856A-91FC74EE718B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A5EDC8F-57CA-4850-856A-91FC74EE718B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A5EDC8F-57CA-4850-856A-91FC74EE718B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1571D3DD-D5F6-40B1-B704-B497A96300EC}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Services\\HabitService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\src\\Services\\HabitService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Data\\DataRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\src\\Data\\DataRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\docs\\Project_Plan.md||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\docs\\Project_Plan.md||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\AdminForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\src\\UI\\AdminForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\LoginForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\src\\UI\\LoginForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\src\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\HabitForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\src\\UI\\HabitForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\StatisticsForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\src\\UI\\StatisticsForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\src\\UI\\MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\HabitTracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\HabitTracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Utilities\\FileHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HabitTracker\\src\\Utilities\\FileHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Project_Plan.md",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\docs\\Project_Plan.md",
+              "RelativeDocumentMoniker": "HabitTracker\\docs\\Project_Plan.md",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\docs\\Project_Plan.md",
+              "RelativeToolTip": "HabitTracker\\docs\\Project_Plan.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-09T23:53:27.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\README.md",
+              "RelativeDocumentMoniker": "HabitTracker\\README.md",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\README.md",
+              "RelativeToolTip": "HabitTracker\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-09T23:52:07.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Data\\DataRepository.cs",
+              "RelativeDocumentMoniker": "HabitTracker\\src\\Data\\DataRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Data\\DataRepository.cs",
+              "RelativeToolTip": "HabitTracker\\src\\Data\\DataRepository.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAAGAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T23:47:31.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HabitService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Services\\HabitService.cs",
+              "RelativeDocumentMoniker": "HabitTracker\\src\\Services\\HabitService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Services\\HabitService.cs",
+              "RelativeToolTip": "HabitTracker\\src\\Services\\HabitService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAEkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T23:43:02.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "HabitTracker\\src\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Services\\AuthService.cs",
+              "RelativeToolTip": "HabitTracker\\src\\Services\\AuthService.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAAGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T23:42:59.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\AdminForm.cs",
+              "RelativeDocumentMoniker": "HabitTracker\\src\\UI\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\AdminForm.cs",
+              "RelativeToolTip": "HabitTracker\\src\\UI\\AdminForm.cs",
+              "ViewState": "AgIAAI0BAAAAAAAAAAAAAKEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T23:42:41.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StatisticsForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\StatisticsForm.cs",
+              "RelativeDocumentMoniker": "HabitTracker\\src\\UI\\StatisticsForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\StatisticsForm.cs",
+              "RelativeToolTip": "HabitTracker\\src\\UI\\StatisticsForm.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T23:42:32.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\MainForm.cs",
+              "RelativeDocumentMoniker": "HabitTracker\\src\\UI\\MainForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\MainForm.cs",
+              "RelativeToolTip": "HabitTracker\\src\\UI\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T23:42:31.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\LoginForm.cs",
+              "RelativeDocumentMoniker": "HabitTracker\\src\\UI\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\LoginForm.cs",
+              "RelativeToolTip": "HabitTracker\\src\\UI\\LoginForm.cs",
+              "ViewState": "AgIAAMsBAAAAAAAAAAAAAN8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T23:42:30.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HabitForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\HabitForm.cs",
+              "RelativeDocumentMoniker": "HabitTracker\\src\\UI\\HabitForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\UI\\HabitForm.cs",
+              "RelativeToolTip": "HabitTracker\\src\\UI\\HabitForm.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAGsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T23:42:27.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\App.config",
+              "RelativeDocumentMoniker": "HabitTracker\\App.config",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\App.config",
+              "RelativeToolTip": "HabitTracker\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-09T23:42:04.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HabitTracker.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\HabitTracker.csproj",
+              "RelativeDocumentMoniker": "HabitTracker\\HabitTracker.csproj",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\HabitTracker.csproj",
+              "RelativeToolTip": "HabitTracker\\HabitTracker.csproj",
+              "ViewState": "AgIAADIAAAAAAAAAAAAiwEoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-09T23:41:55.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FileHelper.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Utilities\\FileHelper.cs",
+              "RelativeDocumentMoniker": "HabitTracker\\src\\Utilities\\FileHelper.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\\u043C\u043A\u0434\\HabitTracker\\HabitTracker\\src\\Utilities\\FileHelper.cs",
+              "RelativeToolTip": "HabitTracker\\src\\Utilities\\FileHelper.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T23:41:37.769Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
